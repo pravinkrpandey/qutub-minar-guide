@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qutub Minar Heritage Tour with Licensed Guide | IndiaPinned</title>
+<meta name="description" content="Book a licensed heritage guide for your Qutub Minar visit. 30-minute tours from ₹600, extend anytime, group pricing on request.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --midnight:#1A1714;
+    --gold:#EF9F27;
+    --saffron:#D85A30;
+    --ivory:#F7F5F2;
+    --ivory-dim:#ece6da;
+    --line:#ddd4c4;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',sans-serif;
+    background:var(--ivory);
+    color:var(--midnight);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .serif{font-family:'Playfair Display',serif;}
+  a{color:inherit;}
+  img{display:block;max-width:100%;}
+
+  /* ---------- TOP STRIP ---------- */
+  .topstrip{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:.6rem;
+    padding:.7rem 1rem;
+    background:var(--midnight);
+    color:var(--ivory);
+    font-size:.78rem;
+    letter-spacing:.06em;
+    text-align:center;
+  }
+  .topstrip img{height:22px;width:auto;border-radius:3px;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    min-height:78vh;
+    display:flex;
+    align-items:flex-end;
+    overflow:hidden;
+  }
+  .hero img{
+    position:absolute;
+    inset:0;
+    width:100%;height:100%;
+    object-fit:cover;
+    object-position:center 35%;
+    z-index:0;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(26,23,20,.05) 0%, rgba(26,23,20,.15) 45%, rgba(26,23,20,.88) 100%);
+    z-index:1;
+  }
+  .hero-content{
+    position:relative;
+    z-index:2;
+    padding:3.5rem 6vw 3.2rem;
+    color:var(--ivory);
+    width:100%;
+  }
+  .eyebrow{
+    font-size:.78rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--gold);
+    font-weight:600;
+    margin-bottom:1rem;
+  }
+  .eyebrow::before{content:"— ";color:var(--gold);}
+  h1.hero-title{
+    font-size:clamp(2.1rem, 5.2vw, 3.6rem);
+    font-weight:700;
+    line-height:1.08;
+    max-width:18ch;
+    margin-bottom:.9rem;
+  }
+  .hero-sub{
+    font-size:clamp(.96rem, 1.4vw, 1.1rem);
+    max-width:46ch;
+    opacity:.92;
+  }
+
+  /* ---------- INFO STRIP ---------- */
+  .info-strip{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:0;
+    background:var(--ivory-dim);
+    border-bottom:1px solid var(--line);
+  }
+  .info-item{
+    flex:1 1 200px;
+    text-align:center;
+    padding:1.6rem 1.2rem;
+    border-right:1px solid var(--line);
+  }
+  .info-item:last-child{border-right:none;}
+  .info-item .label{
+    font-size:.7rem;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:#8a8178;
+    display:block;
+    margin-bottom:.4rem;
+  }
+  .info-item .val{
+    font-family:'Playfair Display',serif;
+    font-weight:600;
+    font-size:1.15rem;
+  }
+
+  /* ---------- ABOUT SECTION ---------- */
+  .about{
+    max-width:680px;
+    margin:0 auto;
+    padding:5rem 6vw 4rem;
+    text-align:center;
+  }
+  .about h2{
+    font-size:clamp(1.6rem, 3vw, 2.1rem);
+    font-weight:600;
+    margin-bottom:1.2rem;
+  }
+  .about p{
+    color:#4a443d;
+    font-size:1rem;
+    max-width:54ch;
+    margin:0 auto;
+  }
+
+  /* ---------- TICKET CARD (signature element) ---------- */
+  .ticket-section{
+    background:var(--midnight);
+    padding:5rem 6vw 6rem;
+  }
+  .ticket-section .section-head{
+    text-align:center;
+    margin-bottom:3rem;
+  }
+  .ticket-section .eyebrow{justify-content:center;display:block;}
+  .ticket-section h2{
+    color:var(--ivory);
+    font-size:clamp(1.6rem, 3vw, 2.1rem);
+    font-weight:600;
+  }
+
+  .ticket{
+    max-width:420px;
+    margin:0 auto;
+    background:var(--ivory);
+    border-radius:6px;
+    position:relative;
+    box-shadow:0 30px 60px -20px rgba(0,0,0,.5);
+  }
+  .ticket-top{
+    padding:2rem 2rem 1.6rem;
+  }
+  .ticket-row-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    margin-bottom:.3rem;
+  }
+  .ticket-row-head .name{
+    font-family:'Playfair Display',serif;
+    font-weight:600;
+    font-size:1.25rem;
+  }
+  .ticket-row-head .price{
+    font-family:'Playfair Display',serif;
+    font-style:italic;
+    font-weight:600;
+    font-size:1.6rem;
+    color:var(--saffron);
+  }
+  .ticket-sub{
+    font-size:.85rem;
+    color:#7a716640;
+  }
+  .ticket-sub{color:#8a8178;}
+
+  .perforation{
+    position:relative;
+    height:1px;
+    margin:0 1.6rem;
+    border-top:2px dashed var(--line);
+  }
+  .perforation::before, .perforation::after{
+    content:"";
+    position:absolute;
+    top:-11px;
+    width:22px;height:22px;
+    background:var(--midnight);
+    border-radius:50%;
+  }
+  .perforation::before{left:-31px;}
+  .perforation::after{right:-31px;}
+
+  .ticket-bottom{
+    padding:1.6rem 2rem 2.2rem;
+  }
+  .ticket-detail{
+    display:flex;
+    justify-content:space-between;
+    font-size:.88rem;
+    padding:.55rem 0;
+    border-bottom:1px solid var(--line);
+  }
+  .ticket-detail:last-of-type{border-bottom:none;margin-bottom:1.4rem;}
+  .ticket-detail span:first-child{color:#8a8178;}
+  .ticket-detail span:last-child{font-weight:600;text-align:right;}
+
+  .cta-btn{
+    display:block;
+    width:100%;
+    text-align:center;
+    background:var(--saffron);
+    color:var(--ivory);
+    font-weight:700;
+    font-size:1rem;
+    padding:1.05rem 1.4rem;
+    border-radius:4px;
+    text-decoration:none;
+    letter-spacing:.02em;
+    transition:transform .15s ease, background .15s ease;
+  }
+  .cta-btn:hover{background:#c44a26;transform:translateY(-1px);}
+  .cta-note{
+    text-align:center;
+    font-size:.76rem;
+    color:#8a8178;
+    margin-top:.8rem;
+  }
+
+  /* group note below ticket */
+  .group-note{
+    max-width:420px;
+    margin:1.8rem auto 0;
+    text-align:center;
+    color:var(--ivory);
+    opacity:.85;
+    font-size:.92rem;
+    padding:1.1rem 1.4rem;
+    border:1px solid rgba(247,245,242,.2);
+    border-radius:4px;
+  }
+  .group-note a{
+    color:var(--gold);
+    text-decoration:underline;
+    font-weight:600;
+  }
+
+  /* ---------- WHAT'S INCLUDED ---------- */
+  .included{
+    max-width:680px;
+    margin:0 auto;
+    padding:5rem 6vw;
+  }
+  .included h2{
+    text-align:center;
+    font-size:clamp(1.5rem, 2.8vw, 1.9rem);
+    font-weight:600;
+    margin-bottom:2.4rem;
+  }
+  .included-list{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1.6rem 2rem;
+  }
+  .included-item{
+    display:flex;
+    gap:.8rem;
+    align-items:flex-start;
+  }
+  .included-item .dot{
+    width:8px;height:8px;
+    border-radius:50%;
+    background:var(--saffron);
+    margin-top:.5rem;
+    flex-shrink:0;
+  }
+  .included-item p{
+    font-size:.92rem;
+    color:#4a443d;
+  }
+  .included-item strong{display:block;font-size:.95rem;margin-bottom:.15rem;}
+
+  /* ---------- FOOTER ---------- */
+  .footer{
+    background:var(--ivory-dim);
+    text-align:center;
+    padding:3.4rem 6vw 2.6rem;
+    border-top:1px solid var(--line);
+  }
+  .footer .credential{
+    font-size:.85rem;
+    max-width:52ch;
+    margin:0 auto 1.4rem;
+    color:#5a534a;
+    line-height:1.7;
+  }
+  .footer .credential strong{color:var(--saffron);font-weight:600;}
+  .footer .brandline{
+    font-family:'Playfair Display',serif;
+    font-style:italic;
+    font-size:.92rem;
+    color:#8a8178;
+  }
+
+  @media (max-width:600px){
+    .included-list{grid-template-columns:1fr;}
+    .info-item{flex:1 1 45%;border-right:none;border-bottom:1px solid var(--line);}
+    .info-item:nth-child(odd){border-right:1px solid var(--line);}
+  }
+</style>
+</head>
+<body>
+
+<div class="topstrip">
+  <img src="logo.png" alt="IndiaPinned">
+  <span>IndiaPinned · Golden Triangle Tours</span>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="hero.jpg" alt="Qutub Minar framed by palm trees">
+  <div class="hero-content">
+    <div class="eyebrow">Qutub Minar, Mehrauli</div>
+    <h1 class="hero-title serif">Qutub Minar Heritage Tour with Licensed Guide</h1>
+    <p class="hero-sub">Walk through 800 years of Delhi Sultanate history with a Government of India Licensed Heritage Guide — right at the monument, on your schedule.</p>
+  </div>
+</section>
+
+<!-- INFO STRIP -->
+<div class="info-strip">
+  <div class="info-item"><span class="label">Starts at</span><span class="val">30 minutes</span></div>
+  <div class="info-item"><span class="label">Price from</span><span class="val">₹600</span></div>
+  <div class="info-item"><span class="label">Language</span><span class="val">English / Hindi</span></div>
+  <div class="info-item"><span class="label">Meeting point</span><span class="val">Entrance, after ticket check</span></div>
+</div>
+
+<!-- ABOUT -->
+<section class="about">
+  <h2 class="serif">See it the way historians do</h2>
+  <p>India's tallest minaret, the Iron Pillar, and the ruins of the first mosque built in Delhi — most visitors walk past them without knowing what they're looking at. A licensed guide turns the same 30 minutes into the actual story: who built it, why, and what survived.</p>
+</section>
+
+<!-- TICKET / BOOKING -->
+<section class="ticket-section">
+  <div class="section-head">
+    <div class="eyebrow">Book your guide</div>
+    <h2 class="serif">Reserve on the spot</h2>
+  </div>
+
+  <div class="ticket">
+    <div class="ticket-top">
+      <div class="ticket-row-head">
+        <span class="name serif">Heritage Walk</span>
+        <span class="price">₹600</span>
+      </div>
+      <div class="ticket-sub">First 30 minutes</div>
+    </div>
+    <div class="perforation"></div>
+    <div class="ticket-bottom">
+      <div class="ticket-detail"><span>Guide</span><span>Govt. Licensed Heritage Guide</span></div>
+      <div class="ticket-detail"><span>Extend tour</span><span>Anytime, just ask your guide</span></div>
+      <div class="ticket-detail"><span>Payment</span><span>Secure UPI / Razorpay</span></div>
+      <a class="cta-btn" href="https://razorpay.me/@pravinkumarpandey" target="_blank" rel="noopener">Pay &amp; Reserve — ₹600</a>
+      <p class="cta-note">You'll receive confirmation on WhatsApp after payment.</p>
+    </div>
+  </div>
+
+  <div class="group-note">
+    Visiting in a group? <a href="https://wa.me/919311109240" target="_blank" rel="noopener">Message on WhatsApp</a> for group pricing.
+  </div>
+</section>
+
+<!-- WHAT'S INCLUDED -->
+<section class="included">
+  <h2 class="serif">What the tour covers</h2>
+  <div class="included-list">
+    <div class="included-item">
+      <span class="dot"></span>
+      <p><strong>Qutub Minar</strong>Its construction, the dynasties who added to it, and why it still stands.</p>
+    </div>
+    <div class="included-item">
+      <span class="dot"></span>
+      <p><strong>The Iron Pillar</strong>1,600 years old and still rust-free — the metallurgy behind it.</p>
+    </div>
+    <div class="included-item">
+      <span class="dot"></span>
+      <p><strong>Quwwat-ul-Islam Mosque</strong>The first mosque built in Delhi, and what came before it.</p>
+    </div>
+    <div class="included-item">
+      <span class="dot"></span>
+      <p><strong>Alai Darwaza</strong>Khilji-era ambition, carved in red sandstone and marble.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p class="credential">
+    Led by <strong>Pravin Kr Pandey</strong>, a Government of India Licensed Heritage Guide with 14 years of experience, who has guided official delegations at the <strong>G20 Summit</strong>, <strong>UNESCO World Heritage Committee</strong>, and the <strong>AI Summit</strong> — all held in India.
+  </p>
+  <p class="brandline">IndiaPinned · Golden Triangle Tours — Drop a pin. Start a story.</p>
+</footer>
+
+</body>
+</html>
